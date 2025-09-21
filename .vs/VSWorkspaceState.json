@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\SwiftShare.Api",
+    "\\SwiftShare.Api\\Controllers",
+    "\\SwiftShare.Api\\Hubs",
+    "\\SwiftShare.Entities",
+    "\\SwiftShare.IServices",
+    "\\SwiftShare.Services"
+  ],
+  "PreviewInSolutionExplorer": false
+}

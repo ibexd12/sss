@@ -1,0 +1,12 @@
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\bin\Debug\net9.0\SwiftShare.Entities.deps.json
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\bin\Debug\net9.0\SwiftShare.Entities.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\bin\Debug\net9.0\SwiftShare.Entities.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\SwiftShare.Entities.csproj.AssemblyReference.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\SwiftShare.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\SwiftShare.Entities.AssemblyInfoInputs.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\SwiftShare.Entities.AssemblyInfo.cs
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\SwiftShare.Entities.csproj.CoreCompileInputs.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\SwiftShare.Entities.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\refint\SwiftShare.Entities.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\SwiftShare.Entities.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.Entities\obj\Debug\net9.0\ref\SwiftShare.Entities.dll

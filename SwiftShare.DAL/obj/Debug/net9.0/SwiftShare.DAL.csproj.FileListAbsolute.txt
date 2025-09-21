@@ -1,0 +1,15 @@
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftShare.DAL.csproj.AssemblyReference.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftShare.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftShare.DAL.AssemblyInfoInputs.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftShare.DAL.AssemblyInfo.cs
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftShare.DAL.csproj.CoreCompileInputs.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\bin\Debug\net9.0\SwiftShare.DAL.deps.json
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\bin\Debug\net9.0\SwiftShare.DAL.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\bin\Debug\net9.0\SwiftShare.DAL.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\bin\Debug\net9.0\SwiftShare.Entities.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\bin\Debug\net9.0\SwiftShare.Entities.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftSha.49CF5F14.Up2Date
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftShare.DAL.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\refint\SwiftShare.DAL.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\SwiftShare.DAL.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.DAL\obj\Debug\net9.0\ref\SwiftShare.DAL.dll

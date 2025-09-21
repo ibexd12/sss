@@ -1,0 +1,15 @@
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\bin\Debug\net9.0\SwiftShare.IServices.deps.json
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\bin\Debug\net9.0\SwiftShare.IServices.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\bin\Debug\net9.0\SwiftShare.IServices.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\bin\Debug\net9.0\SwiftShare.Entities.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\bin\Debug\net9.0\SwiftShare.Entities.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftShare.IServices.csproj.AssemblyReference.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftShare.IServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftShare.IServices.AssemblyInfoInputs.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftShare.IServices.AssemblyInfo.cs
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftShare.IServices.csproj.CoreCompileInputs.cache
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftSha.1D35C764.Up2Date
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftShare.IServices.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\refint\SwiftShare.IServices.dll
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\SwiftShare.IServices.pdb
+C:\Windows\System32\SwiftShare.Backend\SwiftShare.IServices\obj\Debug\net9.0\ref\SwiftShare.IServices.dll

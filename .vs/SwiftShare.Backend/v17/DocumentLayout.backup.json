@@ -1,0 +1,632 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Windows\\System32\\SwiftShare.Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Entities\\Video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\VideosController.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Controllers\\VideosController.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\VideoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Services\\VideoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IVideoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.IServices\\IVideoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\RoomsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Controllers\\RoomsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\RoomService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Services\\RoomService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IRoomService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.IServices\\IRoomService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\ChatService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Services\\ChatService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IChatService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.IServices\\IChatService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\ChatController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Controllers\\ChatController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MongoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\MongoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IVideoRepository.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\IVideoRepository.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\VideoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\VideoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IRoomRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\IRoomRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\RoomRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\RoomRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IMessageRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\IMessageRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MessageRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\MessageRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\ISignalingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.IServices\\ISignalingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\SignalingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Services\\SignalingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\RoomMembersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Controllers\\RoomMembersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Hubs\\RoomsHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Hubs\\RoomsHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Hubs\\SignalingHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Hubs\\SignalingHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Middleware\\JwtAuthenticationMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Api\\Middleware\\JwtAuthenticationMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MongoContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\MongoContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\SwiftShare.Services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Services\\SwiftShare.Services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\RoomMemberService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Services\\RoomMemberService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IRoomMemberService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.IServices\\IRoomMemberService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Entities\\Message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Entities\\Room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\PeerSession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Entities\\PeerSession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\RoomMember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Entities\\RoomMember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\SwiftShare.Entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.Entities\\SwiftShare.Entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IMongoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SwiftShare.DAL\\IMongoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoomService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\RoomService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Services\\RoomService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\RoomService.cs",
+              "RelativeToolTip": "SwiftShare.Services\\RoomService.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAIwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:50:30.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVideoService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IVideoService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.IServices\\IVideoService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IVideoService.cs",
+              "RelativeToolTip": "SwiftShare.IServices\\IVideoService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:59:57.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VideoService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\VideoService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Services\\VideoService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\VideoService.cs",
+              "RelativeToolTip": "SwiftShare.Services\\VideoService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:02:01.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VideosController.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\VideosController.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Controllers\\VideosController.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\VideosController.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Controllers\\VideosController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:05:00.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoomsController.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\RoomsController.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Controllers\\RoomsController.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\RoomsController.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Controllers\\RoomsController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:05:27.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Program.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Program.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Program.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Program.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAIwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:07:10.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\appsettings.json",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\appsettings.json",
+              "RelativeToolTip": "SwiftShare.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T20:13:42.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Video.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Video.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Entities\\Video.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Video.cs",
+              "RelativeToolTip": "SwiftShare.Entities\\Video.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:50:37.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRoomService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IRoomService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.IServices\\IRoomService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IRoomService.cs",
+              "RelativeToolTip": "SwiftShare.IServices\\IRoomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:00:08.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Services\\ChatService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\ChatService.cs",
+              "RelativeToolTip": "SwiftShare.Services\\ChatService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:02:17.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IChatService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.IServices\\IChatService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IChatService.cs",
+              "RelativeToolTip": "SwiftShare.IServices\\IChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:00:30.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAIwHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T07:07:19.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MongoRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MongoRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\MongoRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MongoRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\MongoRepository.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwFUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:56:12.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IVideoRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IVideoRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\IVideoRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IVideoRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\IVideoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:55:13.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VideoRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\VideoRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\VideoRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\VideoRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\VideoRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:54:04.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IRoomRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IRoomRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\IRoomRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IRoomRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\IRoomRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:57:48.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RoomRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\RoomRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\RoomRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\RoomRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\RoomRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:58:10.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IMessageRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IMessageRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\IMessageRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IMessageRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\IMessageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:58:40.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MessageRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MessageRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\MessageRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MessageRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\MessageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:59:04.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ISignalingService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\ISignalingService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.IServices\\ISignalingService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\ISignalingService.cs",
+              "RelativeToolTip": "SwiftShare.IServices\\ISignalingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:00:48.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SignalingService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\SignalingService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Services\\SignalingService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\SignalingService.cs",
+              "RelativeToolTip": "SwiftShare.Services\\SignalingService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAswG4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:02:54.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RoomMembersController.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\RoomMembersController.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Controllers\\RoomMembersController.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Controllers\\RoomMembersController.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Controllers\\RoomMembersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T07:06:00.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SignalingHub.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Hubs\\SignalingHub.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Hubs\\SignalingHub.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Hubs\\SignalingHub.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Hubs\\SignalingHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:06:28.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RoomsHub.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Hubs\\RoomsHub.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Hubs\\RoomsHub.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Hubs\\RoomsHub.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Hubs\\RoomsHub.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAswIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:05:48.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "JwtAuthenticationMiddleware.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Api\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Api\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "RelativeToolTip": "SwiftShare.Api\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:06:57.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MongoContext.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MongoContext.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\MongoContext.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\MongoContext.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\MongoContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:54:43.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SwiftShare.Services.csproj",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\SwiftShare.Services.csproj",
+              "RelativeDocumentMoniker": "SwiftShare.Services\\SwiftShare.Services.csproj",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\SwiftShare.Services.csproj",
+              "RelativeToolTip": "SwiftShare.Services\\SwiftShare.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-26T06:56:48.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RoomMemberService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\RoomMemberService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Services\\RoomMemberService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Services\\RoomMemberService.cs",
+              "RelativeToolTip": "SwiftShare.Services\\RoomMemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:56:21.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IRoomMemberService.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IRoomMemberService.cs",
+              "RelativeDocumentMoniker": "SwiftShare.IServices\\IRoomMemberService.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.IServices\\IRoomMemberService.cs",
+              "RelativeToolTip": "SwiftShare.IServices\\IRoomMemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:53:11.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Room.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Entities\\Room.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Room.cs",
+              "RelativeToolTip": "SwiftShare.Entities\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:51:22.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PeerSession.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\PeerSession.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Entities\\PeerSession.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\PeerSession.cs",
+              "RelativeToolTip": "SwiftShare.Entities\\PeerSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:52:55.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\User.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Entities\\User.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\User.cs",
+              "RelativeToolTip": "SwiftShare.Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:50:04.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Message.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Entities\\Message.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\Message.cs",
+              "RelativeToolTip": "SwiftShare.Entities\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:52:01.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RoomMember.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\RoomMember.cs",
+              "RelativeDocumentMoniker": "SwiftShare.Entities\\RoomMember.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\RoomMember.cs",
+              "RelativeToolTip": "SwiftShare.Entities\\RoomMember.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:51:39.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SwiftShare.Entities.csproj",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\SwiftShare.Entities.csproj",
+              "RelativeDocumentMoniker": "SwiftShare.Entities\\SwiftShare.Entities.csproj",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.Entities\\SwiftShare.Entities.csproj",
+              "RelativeToolTip": "SwiftShare.Entities\\SwiftShare.Entities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T20:36:33.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IMongoRepository.cs",
+              "DocumentMoniker": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IMongoRepository.cs",
+              "RelativeDocumentMoniker": "SwiftShare.DAL\\IMongoRepository.cs",
+              "ToolTip": "C:\\Windows\\System32\\SwiftShare.Backend\\SwiftShare.DAL\\IMongoRepository.cs",
+              "RelativeToolTip": "SwiftShare.DAL\\IMongoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:53:48.32Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
